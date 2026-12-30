@@ -15,6 +15,11 @@ There is **no vector database or embeddings** — relevance ranking is a simple 
 keyword-overlap score (same trick the reference project uses), which keeps the whole app
 static and cheap to host.
 
+Use **Download** in the chat toolbar to save the current conversation as a Markdown file.
+Downloading is available once the assistant has finished responding.
+Literature searches run in a browser worker; the chat displays separate search and
+model-waiting statuses until the response starts streaming.
+
 ## Setup
 
 ```

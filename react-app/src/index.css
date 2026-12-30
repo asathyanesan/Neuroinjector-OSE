@@ -135,6 +135,8 @@ body {
 
 .model-picker button.active { background: var(--panel); color: var(--accent); font-weight: 600; }
 
+.chat-actions { display: flex; gap: 0.5rem; }
+
 .icon-btn {
   display: flex;
   align-items: center;
@@ -147,6 +149,9 @@ body {
   cursor: pointer;
   font-size: 0.8rem;
 }
+
+.download-btn { color: var(--text); }
+.icon-btn:disabled { opacity: 0.5; cursor: not-allowed; }
 
 .messages {
   flex: 1;
